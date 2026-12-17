@@ -1,10 +1,10 @@
 {
   "appName": "Capcut Pro",
   "appIcon": "https://play-lh.googleusercontent.com/eEeRZARSsTzGLZUq8Whe3SpGGeU4cQ5RYhTETGUVK6Fn_cob7fOdHbVKnYwCN_Ykd1-7N6a5UZIv52kLvOd8fW0=s512",
-  "versionName": "4.0.0",
-  "forceUpdate": false,
+  "versionName": "28.5.0",
+  "forceUpdate": true,
   "description": "Official Release v4.0 is out!\nNew UI elements and premium themes.\nEnhanced performance and stability.\nNew premium features added.\nImproved user experience.\nBug fixes and security improvements.",
   "buttonText": "DOWNLOAD",
-  "buttonUrl": "https://t.me/VS_Moder",
+  "buttonUrl": "https://t.me/VS_Moder/56",
   "brandText": "VS_Moder 🇮🇳"
 }
